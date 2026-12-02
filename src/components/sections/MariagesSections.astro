@@ -139,6 +139,9 @@ const cartesCouples = t.couples.cartes.map((c) => ({ ...c, lien: c.page && pageE
 const badges = (t.couples.badges ?? []).map((b) => ({ ...b, img: exiger(imgBadges, b.image, 'badges') }));
 // Texte sur plusieurs lignes dans le fichier : chaque ligne devient une ligne à l'écran.
 const lignes = (s: string, br = '<br />') => s.trim().split(/\n+/).map((l) => L(l)).join(br);
+const micro = t.micro && estRempli(t.micro.texte)
+  ? t.micro.texte.trim().split(/\n+/).map((l) => L(l)).join('<br />')
+  : '';
 const exergue = t.couples.exergue.trim().split(/\n+/).map((l) => L(l)).join('<br />');
 const carrousel = locale === 'fr'
   ? { precedent: 'Lieu précédent', suivant: 'Lieu suivant', pause: 'Mettre le défilement en pause', lecture: 'Reprendre le défilement' }
@@ -312,6 +315,18 @@ const jsonLd = {
   </div>
   <p class="gc-mar-day-note">{T(t.deroule.note)}</p>
 </section>
+
+<!-- ═══ BANDEAU « IMPORTANT » (même style que l'exergue) ═══════════════════ -->
+{micro && (
+  <section class="gc-quote-banner gc-quote-banner--compact gc-reveal" aria-labelledby="gc-mar-micro-title">
+    <div class="gc-quote-inner">
+      <span class="gc-editorial-line" aria-hidden="true"></span>
+      {t.micro?.surtitre && <h2 id="gc-mar-micro-title" class="gc-sec-title"><span class="gc-shimmer gc-attn" data-attn>{T(t.micro.surtitre)}</span></h2>}
+      <blockquote set:html={micro} />
+      <span class="gc-editorial-line" aria-hidden="true"></span>
+    </div>
+  </section>
+)}
 
 <!-- ═══ VIDÉO : bandeau pleine largeur (chargée seulement à l'approche) ═══ -->
 {t.video && (
@@ -1487,6 +1502,18 @@ const jsonLd = {
     observers.push(obs);
   };
 
+  // Mot mis en avant (« IMPORTANT ») : l'animation se rejoue à chaque apparition à l'écran.
+  const initAttn = () => {
+    const els = document.querySelectorAll<HTMLElement>('[data-attn]');
+    if (!els.length) return;
+    const obs = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.target.classList.toggle('is-playing', e.isIntersecting)),
+      { threshold: 0.6 }
+    );
+    els.forEach((el) => obs.observe(el));
+    observers.push(obs);
+  };
+
   const formatFr = (n: number) => n.toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'fr-FR');
   const compter = (el: HTMLElement) => {
     const fin = Number(el.dataset.count || 0);
@@ -1688,6 +1715,7 @@ const jsonLd = {
     observers.splice(0).forEach((o) => o.disconnect());
     document.documentElement.classList.add('gc-js');
     initReveal();
+    initAttn();
     initPlus();
     initMap();
     initFeat();

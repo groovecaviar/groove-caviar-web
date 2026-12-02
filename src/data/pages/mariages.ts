@@ -66,6 +66,7 @@ export interface MariagesContent {
   readonly chiffres: readonly { readonly valeur: string; readonly libelle: string }[];
   readonly intro: { readonly titre: string; readonly texte: string };
   readonly deroule: TitreDouble & { readonly texte: string; readonly note: string; readonly moments: readonly Moment[] };
+  readonly micro?: { readonly surtitre?: string; readonly texte: string };
   readonly video?: { readonly description: string; readonly credit: string; readonly credit_lien?: string };
   readonly avis: TitreDouble & {
     readonly google_libelle: string;

@@ -198,6 +198,35 @@
 .gc-quote-banner blockquote { max-width:60ch; margin:0; font-style:italic;
   font-family: var(--font-quote, 'Cormorant Garamond', serif);
   font-size: clamp(1.6rem,3.4vw,2.6rem); line-height:1.35; color: var(--gc-ink); }
+/* 6b. Variante « compacte » du bandeau (texte plus long, ex. « Important » sur Mariages) :
+   titre de section en tête (.gc-sec-title) + texte plus petit et plus large,
+   pour que chaque ligne tienne sur une seule ligne sur grand écran. */
+.gc-quote-banner--compact { overflow: hidden; } /* l'animation du titre écarte les lettres : pas de débordement sur mobile */
+.gc-quote-banner--compact .gc-quote-inner { max-width: 76rem; gap: 1.75rem; }
+.gc-quote-banner--compact .gc-sec-title { margin: 0; }
+.gc-quote-banner--compact blockquote { max-width: none; font-size: clamp(1.15rem,1.9vw,1.6rem); line-height:1.5; }
+/* 6c. Dans les bandeaux, les lignes dorées se dessinent quand le bandeau apparaît
+   (et non au chargement de la page, où on ne les voyait jamais). */
+.gc-quote-banner.gc-reveal .gc-editorial-line { animation-play-state: paused; }
+.gc-quote-banner.gc-reveal.is-visible .gc-editorial-line { animation-play-state: running; animation-delay: .6s; }
+
+/* 6d. Mot mis en avant (ex. « IMPORTANT ») — s'utilise AVEC .gc-shimmer :
+   <span class="gc-shimmer gc-attn" data-attn>…</span>
+   Les lettres arrivent espacées et floues, se resserrent, le mot passe du noir
+   à l'or, puis le reflet doré (.gc-shimmer) défile en boucle.
+   Rejoué à CHAQUE apparition à l'écran : le script ajoute/retire .is-playing. */
+.gc-attn { display:inline-block; opacity:0; color: var(--gc-ink); animation:none; }
+.gc-attn.is-playing { animation:
+  gc-attn-tracking 1.4s cubic-bezier(.16,1,.3,1) .6s both,
+  gc-attn-to-gold 1s ease 2s both,
+  gc-shimmer 5s linear 3s infinite; }
+@keyframes gc-attn-tracking {
+  from { opacity:0; letter-spacing:.8em; filter: blur(8px); }
+  to   { opacity:1; letter-spacing:-.01em; filter: blur(0); } }
+/* le texte noir devient transparent → le dégradé or de .gc-shimmer apparaît */
+@keyframes gc-attn-to-gold { from { color: var(--gc-ink); } to { color: #0D0D0D00; } }
+@media (prefers-reduced-motion: reduce) {
+  .gc-attn, .gc-attn.is-playing { opacity:1; color:#0D0D0D00; animation:none; } }
 
 /* 7. Paire de boutons côte à côte — RÈGLE DU DESIGN SYSTEM :
    dès que 2 boutons sont côte à côte, ils ont TOUJOURS exactement la même largeur

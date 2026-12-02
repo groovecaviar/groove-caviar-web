@@ -83,7 +83,7 @@ deroule:
     - heure: "18h · Vin d'honneur"
       titre: "Le cocktail, en live"
       texte: |
-        Bossa nova, soul, jazz : une ambiance élégante qui accompagne les retrouvailles sans couvrir les conversations. Pour un moment inoubliable, un saxophoniste, un percussionniste, ou les deux, jouent en live avec le DJ.
+        Bossa nova, soul, jazz ou la musique de votre choix : une ambiance élégante qui accompagne les retrouvailles sans couvrir les conversations. Pour un moment inoubliable, un saxophoniste, un percussionniste, ou les deux, jouent en live avec le DJ.
       etiquettes:
         - "Saxophoniste live"
         - "Percussionniste live"
@@ -116,7 +116,7 @@ deroule:
     - heure: "Minuit · Soirée"
       titre: "Jusqu'au bout de la nuit"
       texte: |
-        Disco, funk, house, des années 80 à aujourd'hui : notre DJ lit la piste en temps réel et fait danser toutes les générations, jusqu'au dernier morceau.
+        Variétés, rock, disco, funk, EDM, house, des années 80 à aujourd'hui : notre DJ lit la piste en temps réel et fait danser toutes les générations, jusqu'au dernier morceau.
       ecoute:
         texte: "Écouter · party mix soul × funk × disco"
         lien: "https://www.mixcloud.com/groovecaviar/party-mix-soul-x-funk-x-disco-mariage-wedding/"
@@ -129,11 +129,21 @@ deroule:
     - heure: "4h · Dernier morceau"
       titre: "La touche finale"
       texte: |
-        Du traditionnel "Les lacs du Connemara" à "The time of my life" de Dirty Dancing, libre à vous de choisir la chanson parfaite pour ce bouquet final plein d'amour qui marquera la fin d'une soirée mémorable.
+        Du traditionnel « Les lacs du Connemara » à « The time of my life » de Dirty Dancing, libre à vous de choisir la chanson parfaite pour ce bouquet final plein d'amour qui marquera la fin d'une soirée mémorable.
       ecoute:
         texte: "Écouter · sélection dernier morceau"
         lien: "https://open.spotify.com/playlist/3S5KGTMxWi0e6o36dJiGsf"
       image_alt: "Une fin de soirée pleine d'amour"
+
+# ── BANDEAU « IMPORTANT » (juste avant la vidéo) ───────────────────────
+#  Même style que le bandeau « Des mariages sans frontières ».
+#  Un retour à la ligne = une nouvelle ligne à l'écran.
+micro:
+  surtitre: "Important"
+  texte: |
+    Une fois derrière les platines, nos DJs ne prennent pas le micro (sauf urgence ou demande des mariés) !
+    Pas d'ambiançage vulgaire ou d'humour douteux façon DJ Jean-Mi 64 au Macumba
+    mais une prestation classe et sobre avec de la bonne musique bien mixée
 
 # ── VIDÉO (bandeau pleine largeur après le déroulé) ───────────────────
 video:
@@ -264,9 +274,9 @@ djs:
   texte: |
     Chaque mariage Groove Caviar est confié à l'un de nos DJs résidents, choisi selon votre style et votre date. Tous partagent la même méthode : une écoute attentive, une préparation minutieuse, et le plaisir de voir une piste pleine jusqu'au bout de la nuit.
   liste:
-    - nom: "Pierre"
+    - nom: "Pierre HDB"
       role: "Fondateur"
-      photo: dj-pierre
+      photo: dj-pierre-hdb
       langues: "FR · EN · ES"
       texte: |
         DJ depuis son adolescence et plus de 150 soirées de mariages à son actif, dont de nombreux mariages internationaux et LGBT+. Des clubs aux châteaux, un DJ qui sait faire danser toutes les générations.
@@ -276,12 +286,12 @@ djs:
       langues: "FR · EN"
       texte: |
         Avec plus de 10 ans d'expérience derrière les platines, Domi sait parfaitement lire un dancefloor et passer le bon morceau au bon moment. Comptez sur lui pour vous faire danser jusqu'au bout de la nuit ! 
-    - nom: "Mike"
+    - nom: "Pierre C."
       role: "DJ résident Sud Ouest"
-      photo: dj-3
-      langues: "⚠️ FR"
+      photo: dj-pierre-c
+      langues: "FR · EN"
       texte: |
-        ⚠️ Deux ou trois phrases de présentation.
+        Un pro des platines avec plus de 20 ans d'expérience, qui a fait des saisons à Ibiza dans sa jeunesse. De retour au Pays Basque après de nombreuses années à l'étranger, il sait mettre le feu sur la piste.
   promesse_titre: "Jamais une date manquée"
   promesse_texte: "Et un réseau de DJs de confiance en cas d'imprévu majeur."
 
@@ -294,11 +304,11 @@ methode:
     - titre: "Votre demande"
       texte: "Un formulaire en quelques minutes : vous nous communiquez vos souhaits et les informations relatives à votre événement."
     - titre: "Notre proposition"
-      texte: "Nous vérifions votre date, notre capacité à répondre parfaitement à votre vision et vous envoyons un devis personnalisé sous 72 h ouvrées."
+      texte: "Nous vérifions la disponibilité de votre date et vous appelons pour discuter de votre projet. Après avoir échangé sur notre capacité à répondre parfaitement à votre vision nous vous envoyons un devis personnalisé sous 72 h ouvrées."
     - titre: "Validation, contrat et formulaire de préparation"
-      texte: "Vous validez notre engagement en versant des arrhes ce qui bloque la date pour vous dans notre agenda. Nous vous envoyons un contrat d'engagement ainsi qu'un formulaire de préparation qui vous permettra de définir vos souhaits pour l'aspect musical du mariage."
+      texte: "Vous validez notre engagement en versant des arrhes, ce qui bloque la date pour vous dans notre agenda. Nous vous envoyons un contrat d'engagement ainsi qu'un formulaire de préparation qui vous permettra de définir vos souhaits pour l'aspect musical du mariage."
     - titre: "Le rdv préparatoire"
-      texte: "En visio ou autour d'un café : ambiance, moments clés, morceaux incontournables… et ceux à ne jamais passer. Nous validons ensemble tous les détails "
+      texte: "En visio ou autour d'un café : ambiance, moments clés, morceaux incontournables… et ceux à ne jamais passer. Nous validons ensemble tous les détails."
     - titre: "Le jour J"
       texte: "Installation discrète avant l'arrivée de vos invités, en lien avec le lieu, le traiteur et votre wedding planner."
     - titre: "La fête"
@@ -362,6 +372,7 @@ tarifs:
         - "Saxophoniste · cocktail et/ou soirée"
         - "Percussionniste · cocktail"
         - "Saxophone + percussions"
+        - "Groupe live ou banda pour le cocktail (mise en contact)"
     - titre: "Lumière & effets"
       liste:
         - "Éclairage d'ambiance (uplighting)"
@@ -530,7 +541,9 @@ faq:
       reponse: |
         Basé à Biarritz, Groove Caviar anime des mariages à Biarritz, Anglet et Bayonne, sur toute la Côte basque (Saint-Jean-de-Luz, Guéthary, Bidart, Arcangues…), dans le Pays Basque intérieur, dans les Landes (Hossegor, Seignosse, Capbreton) et partout en France et à l'international.
 
-    # ⚠️ Question à compléter si tu veux : jusqu'à quelle heure jouez-vous ? Heures supplémentaires ?
+    - question: "Jusqu'à quelle heure jouez-vous ?"
+      reponse: |
+        Nous pouvons jouer jusqu'au bout de la nuit, mais nous recommandons d'arrêter la musique à 4 h du matin maximum pour un mariage. Après cette heure, la piste se vide drastiquement et les mariés passent leur temps à dire au revoir aux invités, sans compter qu'avec les excès d'alcool, l'ambiance se détériore. La plupart des lieux dans lesquels nous intervenons imposent de toute façon une fin de soirée à 4 h.
 
 # ── 13. APPEL FINAL ────────────────────────────────────────────────────
 cta:
