@@ -388,5 +388,46 @@ const phoneHref = 'tel:+33623625704';
     mobile?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggleMenu(false)));
   };
 
+  // ── Changement de langue : on garde la même position dans la page ──────────
+  // Les pages FR et EN ont la même structure (mêmes sections, dans le même ordre).
+  // Au clic sur FR/EN, on note la section affichée en haut de l'écran (son rang dans
+  // <main>) et où on en est dans cette section ; la page traduite s'ouvre au même endroit.
+  const CLE_LANGUE = 'gc-lang-position';
+  const sectionsDeLaPage = () => Array.from(document.querySelectorAll<HTMLElement>('main > *'))
+    .filter((el) => el.offsetHeight > 0);
+  const hauteurHeader = () => document.getElementById('gc-header')?.offsetHeight ?? 0;
+
+  document.addEventListener('click', (ev) => {
+    const lien = (ev.target as Element | null)?.closest<HTMLAnchorElement>('a.gc-lang');
+    if (!lien || lien.classList.contains('is-active') || window.scrollY < 50) return;
+    const repere = hauteurHeader() + 1;
+    const sections = sectionsDeLaPage();
+    const i = sections.findIndex((el) => el.getBoundingClientRect().bottom > repere);
+    if (i < 0) return;
+    const r = sections[i].getBoundingClientRect();
+    const ratio = Math.min(1, Math.max(0, (repere - r.top) / r.height));
+    try {
+      sessionStorage.setItem(CLE_LANGUE, JSON.stringify({ vers: new URL(lien.href).pathname, i, ratio }));
+    } catch { /* navigation privée : on ouvre simplement la page en haut */ }
+  });
+
+  const restaurerPosition = () => {
+    let memo: { vers: string; i: number; ratio: number } | null = null;
+    try {
+      memo = JSON.parse(sessionStorage.getItem(CLE_LANGUE) || 'null');
+      sessionStorage.removeItem(CLE_LANGUE);
+    } catch { return; }
+    if (!memo || memo.vers.replace(/\/$/, '') !== location.pathname.replace(/\/$/, '')) return;
+    const sections = sectionsDeLaPage();
+    const cible = sections[Math.min(memo.i, sections.length - 1)];
+    if (!cible) return;
+    const aller = () => {
+      const top = cible.getBoundingClientRect().top + window.scrollY + memo!.ratio * cible.offsetHeight - hauteurHeader();
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' as ScrollBehavior });
+    };
+    requestAnimationFrame(() => requestAnimationFrame(aller));
+  };
+
   document.addEventListener('astro:page-load', initHeader);
+  document.addEventListener('astro:page-load', restaurerPosition);
 </script>

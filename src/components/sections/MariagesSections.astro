@@ -1,6 +1,6 @@
 ---
 // Page pilier « Mariages » (FR /mariages ↔ EN /en/weddings)
-// Textes : src/data/textes/mariages.fr.yaml (mise à jour à chaud avec npm run dev).
+// Textes : src/data/textes/mariages.fr.yaml / mariages.en.yaml (mise à jour à chaud avec npm run dev).
 // Réutilise les blocs communs du site (hero photo, bandeau intro, titres de
 // section, FAQ, bandeau citation, CTA final, carrousel) ; les classes gc-mar-*
 // ne concernent que ce qui est propre à cette page.
@@ -72,15 +72,18 @@ const djs = t.djs.liste.map((d) => ({
 
 // ── 8. Bien plus qu'un prix : le montant en euros devient un compteur ───────
 const avantages = t.avantages.points.map((p, i) => {
-  const m = p.titre.match(/(\d[\d\s  ]*\d|\d)/);
+  // Montant + sigle € (avant ou après, selon la langue) : tout le bloc est en or.
+  const m = p.titre.match(/(€[\s\u00a0\u202f]?)?(\d[\d\s\u00a0\u202f,.]*\d|\d)([\s\u00a0\u202f]?€)?/);
   const num = String(i + 1).padStart(2, '0');
-  if (!m || m.index === undefined) return { ...p, num, avant: p.titre, chiffre: '', valeur: 0, apres: '' };
+  if (!m || m.index === undefined) return { ...p, num, avant: p.titre, chiffre: '', valeur: 0, apres: '', devAvant: '', devApres: '' };
   return {
     ...p,
     num,
     avant: p.titre.slice(0, m.index),
-    chiffre: m[0],
-    valeur: Number(m[0].replace(/\D/g, '')),
+    devAvant: m[1] ?? '',
+    chiffre: m[2],
+    devApres: m[3] ?? '',
+    valeur: Number(m[2].replace(/\D/g, '')),
     apres: p.titre.slice(m.index + m[0].length),
   };
 });
@@ -499,13 +502,8 @@ const jsonLd = {
         <li class="gc-mar-plus-row" data-plus-row>
           <span class="gc-mar-plus-num" aria-hidden="true">{p.num}</span>
           <div>
-            <h3 class="gc-mar-plus-title">
-              {T(p.avant)}
-              {p.chiffre && (
-                <span class="gc-mar-plus-count" data-count={p.valeur} data-final={T(p.chiffre)}>{T(p.chiffre)}</span>
-              )}
-              {T(p.apres)}
-            </h3>
+            {/* sur une seule ligne : sinon un espace parasite apparaît entre « € » et le montant */}
+            <h3 class="gc-mar-plus-title">{T(p.avant)}{p.chiffre && <span class="gc-mar-plus-amount">{T(p.devAvant)}<span class="gc-mar-plus-count" data-count={p.valeur} data-final={T(p.chiffre)}>{T(p.chiffre)}</span>{T(p.devApres)}</span>}{T(p.apres)}</h3>
             <span class="gc-mar-plus-line" aria-hidden="true"></span>
             <p class="gc-mar-plus-detail">{T(p.detail)}</p>
           </div>
@@ -1132,7 +1130,10 @@ const jsonLd = {
     text-transform: uppercase;
     color: #FFFFFF;
   }
-  .gc-mar-plus-count { color: var(--gc-gold); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  /* Montant + € en or ; chiffres « pleine hauteur » (lining-nums) : sinon les chiffres
+     de la police sont plus petits que les majuscules du titre */
+  .gc-mar-plus-amount { color: var(--gc-gold); white-space: nowrap; }
+  .gc-mar-plus-count { font-variant-numeric: lining-nums tabular-nums; }
   .gc-mar-plus-line {
     display: block;
     height: 1px;
@@ -1514,7 +1515,8 @@ const jsonLd = {
     observers.push(obs);
   };
 
-  const formatFr = (n: number) => n.toLocaleString(document.documentElement.lang === 'en' ? 'en-GB' : 'fr-FR');
+  // Compteur : espace comme séparateur de milliers dans les deux langues (30 000, jamais 30,000)
+  const formatFr = (n: number) => n.toLocaleString('fr-FR');
   const compter = (el: HTMLElement) => {
     const fin = Number(el.dataset.count || 0);
     const texteFinal = el.dataset.final || el.textContent || '';
@@ -1522,7 +1524,7 @@ const jsonLd = {
     const duree = 2800;
     const t0 = performance.now();
     const pas = (t: number) => {
-      const k = Math.min(1, (t - t0) / duree);
+      const k = Math.min(1, Math.max(0, (t - t0) / duree)); // jamais négatif (sinon « -122 » au 1er rafraîchissement)
       const v = Math.round(fin * (1 - Math.pow(1 - k, 3)));
       el.textContent = k < 1 ? formatFr(v) : texteFinal;
       if (k < 1) requestAnimationFrame(pas);

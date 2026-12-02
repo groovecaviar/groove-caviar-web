@@ -2,6 +2,7 @@
 // ⚠️ Les TEXTES ne se modifient pas ici : ils sont dans
 //    src/data/textes/mariages.fr.yaml (et mariages.en.yaml pour l'anglais).
 import rawFr from '~/data/textes/mariages.fr.yaml?raw';
+import rawEn from '~/data/textes/mariages.en.yaml?raw';
 import { loadTextes, verifier, type Locale } from '~/utils/textes';
 
 export interface Lien {
@@ -175,4 +176,5 @@ function charger(raw: string, fichier: string): MariagesContent {
 
 export const mariages: Partial<Record<Locale, MariagesContent>> = {
   fr: charger(rawFr, 'mariages.fr.yaml'),
+  en: charger(rawEn, 'mariages.en.yaml'),
 };

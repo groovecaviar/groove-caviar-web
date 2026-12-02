@@ -1,0 +1,531 @@
+# ══════════════════════════════════════════════════════════════════════
+#  « WEDDINGS » PAGE — ENGLISH TEXTS  (address: /en/weddings)
+# ══════════════════════════════════════════════════════════════════════
+#  Version anglaise de mariages.fr.yaml : même fonctionnement, mêmes
+#  règles (voir les explications en tête du fichier français).
+#  Garde le même ordre de sections et les mêmes « photo: », « portrait: »,
+#  « image: » que la version française.
+#  ⚠️ = point à vérifier ou à compléter (le texte est alors masqué).
+#
+#  Mots-clés visés (référencement) : wedding DJ Biarritz, Basque Country
+#  wedding DJ, destination wedding DJ France, English-speaking wedding DJ.
+# ══════════════════════════════════════════════════════════════════════
+
+# ── COMPTEURS D'AVIS (garde le même chiffre qu'en français) ───────────
+compteurs_avis:
+  google_avis: "60"
+
+seo:
+  # Titre : 60 caractères maximum. Description : 155 caractères environ.
+  titre: "Wedding DJ Biarritz & Basque Country | Groove Caviar"
+  description: "English-speaking wedding DJs in Biarritz and the French Basque Country: 150+ weddings, sound and lighting included. Destination weddings welcome. Quote in 72 h."
+
+# ── 1. HERO ────────────────────────────────────────────────────────────
+hero:
+  surtitre: "Biarritz · Anglet · Bayonne · Basque Country"
+  titre_blanc: "Wedding"
+  titre_or: "DJ"
+
+# ── 2. CHIFFRES CLÉS ───────────────────────────────────────────────────
+chiffres:
+  - valeur: "10+"
+    libelle: "years of weddings"
+  - valeur: "150+"
+    libelle: "weddings played"
+  - valeur: "25000+"
+    libelle: "hi-fi tracks"
+  - valeur: "0"
+    libelle: "missed dates"
+
+# ── 3. INTRO ───────────────────────────────────────────────────────────
+intro:
+  titre: |
+    Your wedding DJ
+    in the Basque Country
+  texte: |
+    Groove Caviar is a DJ agency based in Biarritz, in the French Basque Country. For more than ten years and over 150 weddings, our DJs have kept guests dancing from the cocktail hour to the very last song, in Biarritz, Anglet and Bayonne, all along the Basque coast, in the Landes and abroad. Tailor-made music direction, real-time reading of the dance floor, and a team that speaks English, French and Spanish: your wedding deserves the right soundtrack.
+
+# ── 4. LE DÉROULÉ ──────────────────────────────────────────────────────
+deroule:
+  surtitre: "Your day"
+  titre_blanc: "From your guests' arrival"
+  titre_or: "to the last song"
+  texte: "Every moment of your day has its own music. We build it with you, so the atmosphere feels just like you."
+  note: "Times are given as a guide: we follow the schedule of your day."
+  moments:
+    - heure: "5 pm · Ceremony"
+      titre: "The moment you say “I do”"
+      texte: |
+        Your entrance, the exchange of vows, the exit to applause: every song is chosen with you, and a wireless microphone carries the voices of your officiant, family and witnesses.
+      etiquettes:
+        - "Ceremony sound + microphone"
+      ecoute:
+        texte: "Listen · ceremony entrance selection"
+        lien: "https://open.spotify.com/playlist/0cbcwEudFVe8kC8oDMpGQJ"
+      image_alt: "Outdoor wedding ceremony with music in Biarritz"
+
+    - heure: "6 pm · Cocktail hour"
+      titre: "Cocktails, with live music"
+      texte: |
+        Bossa nova, soul, jazz or the music of your choice: an elegant atmosphere that accompanies the reunions without drowning out conversation. For an unforgettable moment, a saxophonist, a percussionist, or both, play live with the DJ.
+      etiquettes:
+        - "Live saxophonist"
+        - "Live percussionist"
+      ecoute:
+        texte: "Listen · bossa nova cocktail mix"
+        lien: "https://www.mixcloud.com/groovecaviar/groove-caviar-cocktail-mix-bossa-nova-mariage-wedding/"
+      image_alt: "Saxophonist and DJ during a wedding cocktail hour in the Basque Country"
+
+    - heure: "8:30 pm · Dinner"
+      titre: "Dinner, gently"
+      texte: |
+        A soft mix that fills the silence without taking over, so nobody has to raise their voice. Grand entrance, speeches, videos, the arrival of the cake: we orchestrate the highlights with you, the venue and the caterer.
+      ecoute:
+        texte: "Listen · smooth jazz dinner mix"
+        lien: "https://www.mixcloud.com/groovecaviar/dinner-mix-urban-smooth-jazz-mariage-wedding/"
+      image_alt: "Wedding dinner with music in a château near Biarritz"
+
+    - heure: "11:30 pm · First dance"
+      titre: "Your first dance"
+      texte: |
+        Just as you dreamed it: original version, remix or surprise medley, prepared together. And for a magical moment, we can have you dancing on a cloud or surrounded by sparks.
+      etiquettes:
+        - "Option · low-lying cloud effect"
+        - "Option · spark fountains"
+      ecoute:
+        texte: "Listen · first dance selection"
+        lien: "https://open.spotify.com/playlist/01QXNfwZ3GlEScDuaNIonN"
+      image_alt: "Newlyweds' first dance on a low-lying cloud"
+
+    - heure: "Midnight · Party"
+      titre: "All night long"
+      texte: |
+        Pop, rock, disco, funk, EDM, house, from the 80s to today: our DJ reads the dance floor in real time and gets every generation dancing, right up to the last song.
+      ecoute:
+        texte: "Listen · soul × funk × disco party mix"
+        lien: "https://www.mixcloud.com/groovecaviar/party-mix-soul-x-funk-x-disco-mariage-wedding/"
+      citation:
+        texte: "Nobody wanted to leave the dance floor."
+        auteur: "M. & A. · Wedding 2025"
+      image_alt: "Packed dance floor at a wedding party played by Groove Caviar"
+
+    - heure: "4 am · Last song"
+      titre: "The finishing touch"
+      texte: |
+        From the French classic “Les Lacs du Connemara” to “The Time of My Life” from Dirty Dancing, you choose the perfect song for a love-filled finale that will close an unforgettable night.
+      ecoute:
+        texte: "Listen · last song selection"
+        lien: "https://open.spotify.com/playlist/3S5KGTMxWi0e6o36dJiGsf"
+      image_alt: "A love-filled end to the wedding night"
+
+# ── BANDEAU « IMPORTANT » (juste avant la vidéo) ───────────────────────
+#  Un retour à la ligne = une nouvelle ligne à l'écran.
+micro:
+  surtitre: "Important"
+  texte: |
+    Once behind the decks, our DJs don't take the microphone (except in an emergency or at the couple's request)!
+    No cheesy hype-man antics or dubious jokes like a small-town club MC,
+    just a classy, understated performance with great, well-mixed music
+
+# ── VIDÉO ──────────────────────────────────────────────────────────────
+video:
+  description: "A Groove Caviar wedding party on video: decks, dance floor and guests celebrating."
+  credit: "Video: Quentin Vanden"
+  credit_lien: "http://videaste432hz.com/"
+
+# ── 5. AVIS (traduits du français, initiales uniquement) ───────────────
+avis:
+  surtitre: "They said yes to us"
+  titre_blanc: "In our couples'"
+  titre_or: "own words"
+  google_libelle: "Over {google_avis} Google reviews · translated from French"
+  bouton: "Read our reviews on Google"
+  a_la_une:
+    - initiales: "M. & H."
+      date: "Wedding · July 2025"
+      source: google
+      portrait: marie-hugo
+      texte: |
+        We celebrated our wedding on Saturday 26 July 2025 and were lucky enough to have Pierre with us, who handled the sound for our ceremony, the cocktail hour, the dinner and the party.
+
+        Everything was perfectly managed from start to finish. Pierre's kindness and good humour were infectious, and he gave us valuable advice throughout the preparations and on the day itself.
+
+        The result: a magical day and an unforgettable night of dancing! Our guests kept telling us how much fun they had. The atmosphere never dropped, and the dance floor stayed full from the first dance to the last one, at 4 am.
+
+        If you want to fully enjoy your wedding and have a supplier you can trust, you can hand your event over to Pierre with your eyes closed! (Several of our guests even asked for his details for their own events.)
+    - initiales: "M. & S."
+      date: "Wedding · September 2023"
+      source: google
+      portrait: marine-selim
+      texte: |
+        Pierre played our wedding – ceremony, cocktails, dinner and party – and to put it simply, it was perfect from A to Z!
+
+        He guided us and gave us good advice at every stage of preparing his performance. He listens to your needs, respects your tastes, is very professional and, let's be honest, very friendly too.
+
+        When you're planning a big event in which music plays an important part, it's good to feel comfortable and confident, as we did with Pierre.
+
+        We made the right choice: he delighted us and all our guests, who praised the quality of his sets and his music choices.
+
+        100% recommended without a moment's hesitation.
+    - initiales: "M. & C."
+      date: "Wedding · September 2021"
+      source: google
+      portrait: marion-clement
+      texte: |
+        Pierre gave us an exceptional night at our wedding, getting every generation dancing. The dance floor was full the whole time!
+
+        Pierre also helped us prepare the wedding and we felt completely confident: every special moment was planned in advance so that everything went smoothly on the day. Pierre also made an excellent edit for our first dance. We filled in a great form for the “banned” and “must-play” songs; always attentive, Pierre gave us a magical night!
+    - initiales: "M. & A."
+      date: "Wedding · June 2025"
+      source: google
+      portrait: marie-anthony
+      texte: |
+        We booked Pierre (Groove Caviar) for our wedding and we are more than delighted! He is very professional and attentive, both in helping us prepare the wedding and in his performance on the day (from the cocktail hour to the end of the party). He listened to our ideas while guiding us towards the right choices.
+
+        He managed the atmosphere perfectly, with playlists that won over all our guests, of every generation. Nobody wanted to leave the dance floor. We recommend him with our eyes closed and won't hesitate to book him again for our next events.
+    - initiales: "M. & Y."
+      date: "Wedding · October 2023"
+      source: google
+      portrait: maxime-yann
+      texte: |
+        We had the pleasure of booking Groove Caviar for the music at our wedding (cocktails, dinner and party). Promise kept: a dance floor full from start to finish, young and old alike.
+
+        Groove Caviar's performance was of the highest quality. The result: guests delighted from the cocktail hour onwards, and a married couple thrilled with the music, the atmosphere, Pierre's availability and his impressive professionalism. Recommended with your eyes closed!
+    - initiales: "A. & F."
+      date: "Wedding · September 2022"
+      source: google
+      portrait: aurelie-fabrice
+      texte: |
+        Pierre ran our wedding masterfully. High-quality, very professional preparation to make sure he met our wishes as closely as possible, and perfect entertainment throughout the cocktail hour, the dinner and finally the party.
+
+        The dance floor stayed full until the very last song and the guests kept asking for more. Bravo, and thank you for being with us on this unforgettable day.
+  liste:
+    - initiales: "L. & J."
+      date: "Wedding · September 2026"
+      source: google
+      texte: |
+        A huge thank you to Pierre for making our wedding even more incredible!
+
+        We had an exceptional night: the playlist was perfect, the dance floor never emptied and all our guests loved the atmosphere. We danced and partied until the very last minute!
+
+        Pierre was extremely professional, always smiling and in a good mood, with flawless transitions. We really couldn't have dreamed of anyone better for such an important night. Bravo!
+    - initiales: "T. & A."
+      date: "Wedding · August 2025"
+      source: google
+      texte: |
+        Pierre was incredible at our wedding party! Lots of people stayed on the dance floor until the end, the atmosphere was crazy. Professional, reassuring and smooth, everything was perfect. Highly recommended!
+    - initiales: "P. & H."
+      date: "Wedding · August 2026"
+      source: google
+      texte: |
+        Pierre played a big part in the success of our wedding and is extremely professional. From the preparation meeting to the last song of our party, Groove Caviar met all our expectations.
+
+        Attentive to our musical tastes (and those of our guests), he got every generation dancing all night long without the dance floor ever emptying! The option of adding a saxophone is a real plus.
+
+        Thank you so much Pierre, we recommend you 100%!
+    - initiales: "M. & B."
+      date: "Multicultural wedding · May 2025"
+      source: google
+      texte: |
+        A great experience for our wedding: Pierre was there to meet our expectations for a multicultural wedding. We worked a lot beforehand to make sure everything went perfectly. Thanks again!
+    - initiales: "M. & Y."
+      date: "Multicultural wedding · August 2024"
+      source: google
+      texte: |
+        Pierre has a methodical approach that satisfies even the most demanding music lovers. We wanted to keep things elegant and gentle at first, then move on to an atmosphere full of energy and dancing for our multicultural wedding.
+
+        He listened to us and understood the essence and energy of every moment: we laughed, we cried, then we danced all night long! Thank you Groove Caviar, we highly recommend you!
+    - initiales: "J. & L."
+      date: "Wedding · May 2023"
+      source: google
+      texte: |
+        Pierre was the DJ at our wedding. We were delighted with the quality of his service! He was available, caring and quickly understood what we wanted. An extremely kind, cheerful and genuinely lovely man!
+
+        I recommend him 100% and thank him for getting our guests dancing all night long.
+
+# ── 6. NOS DJs ─────────────────────────────────────────────────────────
+djs:
+  surtitre: "Our DJs"
+  titre_blanc: "Three DJs,"
+  titre_or: "one standard"
+  texte: |
+    Every Groove Caviar wedding is entrusted to one of our resident DJs, chosen to match your style and your date. They all share the same method: attentive listening, meticulous preparation, and the joy of seeing a full dance floor until the end of the night.
+  liste:
+    - nom: "Pierre HDB"
+      role: "Founder"
+      photo: dj-pierre-hdb
+      langues: "FR · EN · ES"
+      texte: |
+        A DJ since his teenage years with over 150 weddings to his name, including many international and LGBTQ+ weddings. From clubs to châteaux, a DJ who knows how to get every generation dancing.
+    - nom: "Domi"
+      role: "Resident DJ · Paris region"
+      photo: dj-domi
+      langues: "FR · EN"
+      texte: |
+        With more than 10 years behind the decks, Domi knows exactly how to read a dance floor and play the right song at the right moment. Count on him to keep you dancing all night long!
+    - nom: "Pierre C."
+      role: "Resident DJ · South-West France"
+      photo: dj-pierre-c
+      langues: "FR · EN"
+      texte: |
+        A seasoned pro with more than 20 years of experience, who spent several summer seasons in Ibiza in his youth. Back in the Basque Country after many years abroad, he knows how to set the dance floor on fire.
+  promesse_titre: "Never a missed date"
+  promesse_texte: "And a network of trusted DJs in case of a major emergency."
+
+# ── 7. NOTRE MÉTHODE ───────────────────────────────────────────────────
+methode:
+  surtitre: "Our method"
+  titre_blanc: "Six steps,"
+  titre_or: "zero stress"
+  etapes:
+    - titre: "Your request"
+      texte: "A form that takes just a few minutes: you tell us what you'd like and give us the details of your event."
+    - titre: "Our proposal"
+      texte: "We check that your date is available and call you to talk about your project. Once we have discussed how we can perfectly match your vision, we send you a personalised quote within 72 working hours."
+    - titre: "Booking, contract and planning form"
+      texte: "You confirm the booking by paying a deposit, which secures your date in our diary. We then send you a contract and a planning form so you can set out your wishes for the music at your wedding."
+    - titre: "The planning meeting"
+      texte: "By video call or over a coffee: atmosphere, key moments, must-play songs… and the ones never to play. Together, we go over every detail."
+    - titre: "The big day"
+      texte: "Discreet setup before your guests arrive, in coordination with the venue, the caterer and your wedding planner."
+    - titre: "The party"
+      texte: "Our DJ reads your dance floor and adapts every transition live. All you have to do is dance."
+
+# ── 8. BIEN PLUS QU'UN PRIX ────────────────────────────────────────────
+avantages:
+  surtitre: "Our commitments"
+  titre_blanc: "Much more"
+  titre_or: "than a price"
+  texte: "When you choose Groove Caviar for your wedding, you get many benefits that don't appear on a quote."
+  points:
+    - titre: "Over €30 000 of music"
+      detail: "From timeless classics to the latest releases, in hi-fi quality."
+    - titre: "Over €10 000 of equipment"
+      detail: "Professional gear renowned for its quality and reliability."
+    - titre: "Experienced professional DJs"
+      detail: "No beginners here: only skilled DJs with proven expertise."
+    - titre: "A wedding free of technical worries"
+      detail: "Zero risk doesn't exist, but all our equipment has a backup: the music won't stop."
+    - titre: "Peace of mind, thanks to a reliable team"
+      detail: "We have never missed a date and have a backup network if needed."
+    - titre: "Meticulous preparation, a tailor-made service"
+      detail: "No standard playlist, but music that reflects who you are and a seamless organisation."
+    - titre: "Friendly support and a polished appearance"
+      detail: "We're going to party together: we might as well be friendly, polite and well dressed."
+
+# ── 9. TARIFS & OPTIONS ────────────────────────────────────────────────
+tarifs:
+  surtitre: "Prices & options"
+  titre_blanc: "An exceptional service,"
+  titre_or: "tailor-made options"
+  formule:
+    nom: "Full wedding package"
+    a_partir_de: "from"
+    prix: "€1,999"
+    saison: "in high season (April – October)"
+    remise: "Preferential rates off-season"
+    inclus:
+      - "Music for the cocktail hour, dinner and party, right up to the last song"
+      - "Professional DJ equipment"
+      - "Sound for the cocktail hour"
+      - "Sound for the dinner and party"
+      - "Club-style dance floor lighting"
+      - "A wireless microphone for speeches"
+      - "Tailor-made preparation of your evening"
+      - "A planning meeting"
+      - "Setup and teardown"
+      - "Travel expenses"
+    mention: "Every wedding is unique: the final price depends on your venue, the duration and the options you choose."
+    bouton: "Get my quote"
+  options_titre: "Want to go further?"
+  options_texte: "Live musicians, effects, shows: options to add as you wish, to give every moment of the day an extra touch."
+  options:
+    - titre: "Live musicians"
+      liste:
+        - "Saxophonist · cocktail hour and/or party"
+        - "Percussionist · cocktail hour"
+        - "Saxophone + percussion"
+        - "Live band or brass band for the cocktail hour (introduction)"
+    - titre: "Lighting & effects"
+      liste:
+        - "Ambient uplighting"
+        - "Dancing on a cloud"
+        - "Spark fountains · gold or silver"
+        - "Mirror ball"
+        - "Light show with a dedicated technician"
+    - titre: "Ceremony & speeches"
+      liste:
+        - "Ceremony sound and music"
+        - "Extra wireless microphones & mixing desk"
+        - "Lectern for speeches"
+        - "Video projection (screen + projector)"
+        - "Battery-powered system (no mains power needed)"
+    - titre: "Shows available"
+      liste:
+        - "Scratch show by a three-time world champion"
+        - "Magician"
+        - "Roaming burlesque cabaret"
+
+# ── 10. LOCALISATION ───────────────────────────────────────────────────
+localisation:
+  surtitre: "Where we play"
+  titre_blanc: "From the Basque coast"
+  titre_or: "to all over the world"
+  texte: |
+    Based in Biarritz, Groove Caviar gets your guests dancing all along the Basque coast and in the Landes,
+    everywhere in France and abroad.
+  carte_legende: "A few places where we've got guests dancing"
+  lieux_titre: "Our favourite venues"
+  # Noms des lieux : identiques à la version française (ils servent aussi à trouver les photos).
+  avec_photo:
+    - nom: "Château d'Arcangues"
+      ville: "Arcangues"
+    - nom: "Hôtel du Palais"
+      ville: "Biarritz"
+    - nom: "Domaine Elhorria"
+      ville: "Biarritz"
+    - nom: "Domaine de Larbéou"
+      ville: "Bayonne"
+    - nom: "Château du Clair de Lune"
+      ville: "Biarritz"
+    - nom: "Château de Larraldia"
+      ville: "Villefranque"
+    - nom: "La Ferme aux Piments"
+      ville: "Saint-Pée-sur-Nivelle"
+    - nom: "70 Hectares & l'Océan"
+      ville: "Seignosse"
+    - nom: "Les Hortensias du Lac"
+      ville: "Hossegor"
+    - nom: "Domaine Arremonteguy"
+      ville: "Urt"
+    - nom: "Château de Brindos"
+      ville: "Anglet"
+    - nom: "Théâtre de la Nature"
+      ville: "Arcangues"
+  autres: "And also: Espace de l'Océan and Espace Maïténa (Anglet), Maison Chiberta (Anglet), Château de Monbet (Saint-Lon-les-Mines), Ferme Inharria (Saint-Pée-sur-Nivelle), Ferme Ostalapia (Ahetze), Château de Campet (Campet-et-Lamolère), Domaine de Tilh (Loubieng)."
+  zones_titre: "Where we work"
+  zones:
+    - surtitre: "Biarritz · Anglet · Bayonne"
+      titre: "Our home port"
+      texte: "Châteaux, estates and villas around Biarritz: we know the venues, their teams and their constraints."
+    - surtitre: "Basque Country"
+      titre: "Coast & inland"
+      texte: "Saint-Jean-de-Luz, Urt, Saint-Pée-sur-Nivelle, Cambo-les-Bains… villages and estates in the heart of the Basque Country."
+      page: /en/weddings/basque-country
+    - surtitre: "Landes"
+      titre: "Ocean & forest"
+      texte: "Hossegor, Seignosse, Capbreton… weddings among lakes, pine forests and the ocean."
+      page: /en/weddings/landes
+    - surtitre: "All over France"
+      titre: "Paris & beyond"
+      texte: "Paris region, Bordeaux, Provence… we can play wherever you like, as our DJs travel everywhere."
+    - surtitre: "Abroad"
+      titre: "Your wedding outside France"
+      texte: "Getting married in another country? A DJ with an international music culture, at ease with guests from all over the world, in English, French or Spanish."
+      page: /en/weddings/abroad
+  lien_texte: "Discover"
+
+# ── 11. À CHAQUE COUPLE SA BANDE-SON ───────────────────────────────────
+couples:
+  surtitre: "Tailor-made weddings"
+  titre_blanc: "Every couple,"
+  titre_or: "its own soundtrack"
+  exergue: |
+    Weddings without borders,
+    a playlist made for you and your guests
+  texte: "Cultures, languages, stories: we build a programme that brings all your guests together."
+  cartes:
+    - surtitre: "Multicultural"
+      titre: "Two cultures, one dance floor"
+      texte: "Couples of different nationalities getting married in France: we blend the music of both your countries so that every family feels at home."
+      page: /en/weddings/multicultural
+    - surtitre: "Destination wedding"
+      titre: "Getting married in the Basque Country"
+      texte: "Coming from abroad to get married in the region? We work with you in English or Spanish, with a programme designed for your guests."
+      page: /en/weddings/international
+    - surtitre: "LGBTQ+"
+      titre: "Love is love"
+      texte: "A celebration that looks like you, elegant and inclusive, with the same high standards for every couple."
+      page: /en/weddings/lgbtq
+    - surtitre: "Vow renewal"
+      titre: "Saying “I do” again"
+      texte: "Vow renewal, wedding anniversary: 10, 25 or 50 years later, relive your celebration with those who were there, and those who have joined you since."
+      page: /en/weddings/vow-renewal
+  lien_texte: "Discover"
+  badges_titre: "Recognised and recommended"
+  badges:
+    - nom: "LGBTQ+ Friendly"
+      image: lgbtq-friendly
+    - nom: "Recommended by Mariages.net"
+      image: mariages-net
+    - nom: "The Knot — Best of Weddings, Hall of Fame"
+      image: theknot
+    - nom: "WeddingWire Rated"
+      image: weddingwire
+    - nom: "Top Pro StarOfService"
+      image: starofservice
+
+# ── 12. FAQ ────────────────────────────────────────────────────────────
+faq:
+  surtitre: "FAQ"
+  titre: "Everything about your wedding DJ"
+  questions:
+    - question: "How much does a wedding DJ cost in Biarritz?"
+      reponse: |
+        At Groove Caviar, a full wedding DJ package starts at €1,999 in high season (April to October), with preferential rates off-season. It includes music from the cocktail hour to the end of the party, sound, dance floor lighting, a wireless microphone and the preparation of your evening. As every wedding is unique, the price depends on your venue, the duration and the options you choose: we send you a free, no-obligation personalised quote within 72 working hours of your [quote request](/en/quote/wedding).
+
+    - question: "What does the full package include?"
+      reponse: |
+        Music from the cocktail hour to the end of the party, professional DJ equipment, sound for the dinner and party, sound for the cocktail hour, club-style dance floor lighting, a wireless microphone for speeches, the preparation of your evening, a planning meeting, setup, teardown and travel expenses.
+
+    - question: "How far in advance should we book our wedding DJ?"
+      reponse: |
+        As soon as your date and venue are set: Saturdays from May to September are the most requested and go quickly. Off-season, we usually have more availability, at preferential rates.
+
+    - question: "How do we book our date?"
+      reponse: |
+        Fill in our [quote request form](/en/quote/wedding). We check that your date is available and send you a personalised quote within 72 working hours. Your date is then secured once the contract is signed and a €400 deposit is paid.
+
+    - question: "Can you play outdoors, in a garden or on a terrace?"
+      reponse: |
+        Yes: the cocktail hour often takes place on a terrace or in château gardens, and we set up our sound system there. The DJ and the equipment simply need to be sheltered from the weather: in case of rain, please plan a covered area (marquee, gazebo, covered terrace or porch).
+
+    - question: "What happens if your DJ can't make it?"
+      reponse: |
+        In more than ten years, Groove Caviar has never missed a date. In the event of a serious last-minute emergency, we call on our network of trusted professional DJs to make sure your party goes ahead.
+
+    - question: "Can we choose the songs, and the ones not to play?"
+      reponse: |
+        Of course. At the planning meeting, we define together the atmosphere for each moment, your must-play songs and the ones never to play. On the day, the DJ builds the transitions live according to your guests' energy. For inspiration, explore our [wedding playlists](/en/music#wedding-playlists).
+
+    - question: "Do you offer musicians for the cocktail hour?"
+      reponse: |
+        Yes: a saxophonist, a percussionist, or both, can accompany the DJ live during the cocktail hour, and the saxophonist during the party too (subject to availability). We can also put you in touch with live bands or brass bands, and we take over the music whenever they take a break so it never stops.
+
+    - question: "Do you speak English and Spanish for an international wedding?"
+      reponse: |
+        Yes. We welcome your guests and make announcements in English, French or Spanish, and we build a programme that brings together all the cultures present.
+
+    - question: "Which areas do you cover?"
+      reponse: |
+        Based in Biarritz, Groove Caviar plays weddings in Biarritz, Anglet and Bayonne, all along the Basque coast (Saint-Jean-de-Luz, Guéthary, Bidart, Arcangues…), in the inland Basque Country, in the Landes (Hossegor, Seignosse, Capbreton), everywhere in France and abroad.
+
+    - question: "How late do you play?"
+      reponse: |
+        We can play all night long, but for a wedding we recommend stopping the music at 4 am at the latest. After that, the dance floor empties drastically and the couple spends their time saying goodbye to guests, not to mention that the atmosphere tends to deteriorate as the drinks take their toll. In any case, most of the venues where we play require the party to end at 4 am.
+
+# ── 13. APPEL FINAL ────────────────────────────────────────────────────
+cta:
+  titre_blanc: "Is your date"
+  titre_or: "still available?"
+  texte: "Tell us all about your wedding: we'll get back to you within 72 working hours with a tailor-made proposal."
+  bouton_devis:
+    texte: "Request a quote"
+    page: /en/quote/wedding
+  bouton_contact:
+    texte: "Call us"
+    page: "tel:+33623625704"
+
+# ── Barre fixe en bas de l'écran (mobile) ──────────────────────────────
+barre_mobile:
+  bouton: "Request a quote"
